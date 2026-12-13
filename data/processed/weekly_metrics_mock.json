@@ -1,0 +1,194 @@
+{
+  "metrics": {
+    "window": {
+      "start": "2026-12-06",
+      "end": "2026-12-12",
+      "prior_start": "2026-11-29",
+      "prior_end": "2026-12-05"
+    },
+    "total_reviews": {
+      "current": 640,
+      "prior": 209,
+      "delta_pct": 206.2
+    },
+    "top_issue_types": [
+      {
+        "issue_type": "delivery",
+        "count": 108,
+        "pct_of_week": 16.9
+      },
+      {
+        "issue_type": "product_quality",
+        "count": 94,
+        "pct_of_week": 14.7
+      },
+      {
+        "issue_type": "packaging",
+        "count": 81,
+        "pct_of_week": 12.7
+      },
+      {
+        "issue_type": "customer_service",
+        "count": 52,
+        "pct_of_week": 8.1
+      },
+      {
+        "issue_type": "skin_reaction_or_safety",
+        "count": 38,
+        "pct_of_week": 5.9
+      },
+      {
+        "issue_type": "pricing",
+        "count": 37,
+        "pct_of_week": 5.8
+      },
+      {
+        "issue_type": "other",
+        "count": 10,
+        "pct_of_week": 1.6
+      }
+    ],
+    "sentiment": {
+      "positive_pct": 36.1,
+      "neutral_pct": 8.0,
+      "negative_pct": 55.9
+    },
+    "prior_sentiment": {
+      "positive_pct": 35.9,
+      "neutral_pct": 8.6,
+      "negative_pct": 55.5
+    },
+    "sentiment_trend": {
+      "positive_share_delta_pp": 0.2,
+      "neutral_share_delta_pp": -0.6,
+      "negative_share_delta_pp": 0.4
+    },
+    "high_urgency": {
+      "current_count": 70,
+      "prior_count": 30,
+      "delta": 40,
+      "by_issue_type": {
+        "skin_reaction_or_safety": 38,
+        "customer_service": 16,
+        "delivery": 10,
+        "packaging": 6
+      }
+    },
+    "sample_summaries": [
+      {
+        "review_id": "REV-11566",
+        "issue_type": "skin_reaction_or_safety",
+        "sentiment": "negative",
+        "urgency": "high",
+        "summary": "Expected way better from AuraDew Botanics after three weeks. Broke out in painful cystic bumps and peeling skin after three weeks."
+      },
+      {
+        "review_id": "REV-10095",
+        "issue_type": "customer_service",
+        "sentiment": "negative",
+        "urgency": "high",
+        "summary": "Expected way better from AuraDew Botanics after a week. Returned the unopened jar a week ago and still waiting on customer care for my refun"
+      },
+      {
+        "review_id": "REV-13047",
+        "issue_type": "skin_reaction_or_safety",
+        "sentiment": "negative",
+        "urgency": "high",
+        "summary": "Not worth the hype at all. Broke out in painful cystic bumps and peeling skin after a week."
+      },
+      {
+        "review_id": "REV-13083",
+        "issue_type": "skin_reaction_or_safety",
+        "sentiment": "negative",
+        "urgency": "high",
+        "summary": "Writing this after giving it a full month. Immediate burning sensation and red itchy hives on my rosacea-prone skin within 10 minutes."
+      },
+      {
+        "review_id": "REV-10727",
+        "issue_type": "customer_service",
+        "sentiment": "negative",
+        "urgency": "high",
+        "summary": "Charged twice on my card and zero response from your team after two weeks. Issue a refund today before I take legal action."
+      },
+      {
+        "review_id": "REV-12795",
+        "issue_type": "skin_reaction_or_safety",
+        "sentiment": "negative",
+        "urgency": "high",
+        "summary": "Honestly frustrated with how this turned out. Caused swelling around my eyelids and stinging\u2014had to wash off and see a doctor."
+      },
+      {
+        "review_id": "REV-11673",
+        "issue_type": "skin_reaction_or_safety",
+        "sentiment": "negative",
+        "urgency": "high",
+        "summary": "Expected way better from AuraDew Botanics after a week. Caused swelling around my eyelids and stinging\u2014had to wash off and see a doctor."
+      },
+      {
+        "review_id": "REV-12408",
+        "issue_type": "skin_reaction_or_safety",
+        "sentiment": "negative",
+        "urgency": "high",
+        "summary": "Writing this after giving it two weeks. Immediate burning sensation and red itchy hives on my normal skin within 10 minutes."
+      },
+      {
+        "review_id": "REV-12779",
+        "issue_type": "skin_reaction_or_safety",
+        "sentiment": "negative",
+        "urgency": "high",
+        "summary": "Honestly frustrated with how this turned out. Caused swelling around my eyelids and stinging\u2014had to wash off and see a doctor."
+      },
+      {
+        "review_id": "REV-12964",
+        "issue_type": "delivery",
+        "sentiment": "negative",
+        "urgency": "high",
+        "summary": "Package never arrived after 3 days and support stopped replying. Refund my full amount immediately or I will dispute the charge."
+      },
+      {
+        "review_id": "REV-12628",
+        "issue_type": "skin_reaction_or_safety",
+        "sentiment": "negative",
+        "urgency": "high",
+        "summary": "Expected way better from AuraDew Botanics after 3 days. Caused swelling around my eyelids and stinging\u2014had to wash off and see a doctor."
+      },
+      {
+        "review_id": "REV-10332",
+        "issue_type": "skin_reaction_or_safety",
+        "sentiment": "negative",
+        "urgency": "high",
+        "summary": "Very disappointed with my order for dry sensitive skin. My cheeks flushed bright red and felt hot right after applying. Unsafe!"
+      }
+    ]
+  },
+  "executive_report": {
+    "headline": "Weekly Voice Digest (2026-12-06 to 2026-12-12): 640 reviews, 70 high-urgency escalations",
+    "bullets": [
+      {
+        "theme": "Top Complaint Drivers",
+        "insight": "'delivery' (108 reviews) and 'product_quality' (94 reviews) led customer complaints this week.",
+        "suggested_action": "Audit fulfillment/QC logs for 'delivery' and 'product_quality' across top affected SKUs."
+      },
+      {
+        "theme": "Sentiment Trajectory",
+        "insight": "Negative review share shifted by +0.4 percentage points versus the prior 7 days (55.9% negative overall).",
+        "suggested_action": "Prioritise proactive follow-up on 1-2 star orders in the hardest-hit category."
+      },
+      {
+        "theme": "Safety & Urgent Triage",
+        "insight": "70 high-urgency items (skin reactions, immediate refund demands, or legal threats) require immediate human escalation.",
+        "suggested_action": "Route all high-urgency tickets to the senior specialist SLA queue (<2h response)."
+      },
+      {
+        "theme": "Packaging & Transit Protection",
+        "insight": "Leaking pumps, broken droppers, and courier delays remain recurring friction points.",
+        "suggested_action": "Review neck-seal torque specs and add tamper-evident cushioning on glass bottles."
+      },
+      {
+        "theme": "Customer Praise & Retention",
+        "insight": "Positive feedback remains at 36.1% with strong affinity for lightweight texture and hydration.",
+        "suggested_action": "Highlight top-rated routine pairings in post-purchase onboarding emails."
+      }
+    ]
+  }
+}

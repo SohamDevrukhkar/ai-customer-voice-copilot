@@ -1,0 +1,55 @@
+name: Weekly Customer Voice Report
+
+on:
+  schedule:
+    # Every Monday at 09:00 UTC
+    - cron: "0 9 * * 1"
+  workflow_dispatch:
+    inputs:
+      as_of_date:
+        description: "Optional end date (YYYY-MM-DD) for the 7-day window"
+        required: false
+        default: ""
+
+jobs:
+  weekly-report:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Generate and deliver weekly customer voice report
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: gemini-2.5-flash
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          REPORT_RECIPIENT_EMAIL: ${{ secrets.REPORT_RECIPIENT_EMAIL }}
+        run: |
+          AS_OF_FLAG=""
+          if [ -n "${{ github.event.inputs.as_of_date }}" ]; then
+            AS_OF_FLAG="--as-of ${{ github.event.inputs.as_of_date }}"
+          fi
+          python3 -m src.report --send-slack --send-email $AS_OF_FLAG
+
+      - name: Upload weekly report artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: weekly-customer-voice-report
+          path: |
+            docs/weekly_report_latest.md
+            data/processed/weekly_metrics_latest.json
+

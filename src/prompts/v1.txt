@@ -1,0 +1,12 @@
+Classify the customer review below and return JSON only with no markdown or extra text.
+
+Allowed values:
+- issue_type: "product_quality" | "delivery" | "packaging" | "pricing" | "customer_service" | "skin_reaction_or_safety" | "other" | "none"
+- sentiment: "positive" | "neutral" | "negative"
+- urgency: "low" | "medium" | "high"
+- summary: concise one-line summary (3 to 240 characters)
+
+Return a single JSON object with keys: "issue_type", "sentiment", "urgency", "summary".
+
+Review:
+{review_text}
